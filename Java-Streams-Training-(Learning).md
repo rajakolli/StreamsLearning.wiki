@@ -32,3 +32,17 @@ A stream is a sequence of data values supporting sequential and parallel aggrega
 >     Java Streams cannot be reusable after calling a teriminal operation.
 >     To perform a computation on the same elements from the data source, we have to recrete the stream pipeline.
 >     Java Streams can throw an illegalStateException in case of reusing
+
+## Stream Operation
+> #### Internal Iteration
+>     
+> #### Parallel
+>     use parallelStream() instead stream()
+>     Easy to use when using internal iteration provided by stream.
+> #### Intermediate Operations
+>     Intermediate operation is also called lazy operations.
+>     Intermediate operation on a stream produces another stream.
+>     filter(), map() are lazy operations.
+> #### Terminal Operations
+>     Terminal operations are also called eager operations
+>     reduce() is a eager operation.
