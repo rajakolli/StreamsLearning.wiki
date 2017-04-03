@@ -1,2 +1,2 @@
-Welcome to the StreamsLearning wiki!
+# Welcome to the StreamsLearning [Wiki](https://github.com/rajakolli/StreamsLearning/wiki/Java-Streams-Training-(Learning))!
 https://github.com/rajakolli/StreamsLearning/wiki/Java-Streams-Training-(Learning)
